@@ -1,8 +1,8 @@
 # Raiymbek Usnadin
 
-**Machine Learning · Python Development · Applied Mathematics**
+**Python Development · Machine Learning · Backend Engineering**
 
-I am an applied mathematics student interested in building reproducible machine learning experiments and practical software. My work connects mathematical methods, model evaluation, and reliable Python services.
+I build Python projects, machine learning experiments, and practical software services. I focus on reproducible workflows, reliable APIs, and thoughtful model evaluation.
 
 ## Selected projects
 
@@ -19,10 +19,9 @@ I am an applied mathematics student interested in building reproducible machine 
 - **Machine learning:** PyTorch, scikit-learn, anomaly detection, generative models, model evaluation
 - **Backend & testing:** FastAPI, Django, REST APIs, pytest
 - **Tools:** Git, GitHub, Docker
-- **Mathematical foundations:** mathematical modeling, optimization, numerical methods
 
 ## Currently exploring
 
 - Reproducible machine learning workflows and MLOps
 - Robust evaluation and monitoring of ML systems
-- Turning mathematical ideas into usable software
+- Building useful, maintainable software
